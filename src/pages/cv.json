@@ -1,0 +1,14 @@
+{
+  "experience": {
+    "company": "ZWEI Hunde Ingenieros SAC (ZHI SAC)",
+    "role": "Practicante de Oficina Técnica - OTC",
+    "period": "Agosto 2025 - diciembre 2025",
+    "description": "Soporte de TI y gestión técnica, contribuyendo a las actividades del área."
+  },
+  "education": {
+    "institution": "Universidad San Ignacio del Loyola",
+    "program": "Ingeniería de Software",
+    "period": "2022 - actualidad"
+  },
+  "skills": ["JavaScript", "Java", "C++", "MySQL", "SQL Server", "HTML", "CSS", "React", "Bootstrap", "Tailwind", "Microsoft Office"]
+}

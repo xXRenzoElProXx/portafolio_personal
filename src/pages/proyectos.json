@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "name": "Experiencia OTC",
+      "type": "Experiencia profesional - ZHI SAC",
+      "description": "Soporte de TI y gestión técnica en Oficina Técnica.",
+      "stack": ["Soporte de TI", "Gestión técnica", "Microsoft Office"]
+    },
+    {
+      "name": "ReportaLab",
+      "type": "Proyecto full stack - Portafolio",
+      "description": "Aplicación web para reportar fallas en equipos mediante códigos QR, con seguimiento público y gestión privada de incidencias.",
+      "stack": ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "JWT"],
+      "featured": true,
+      "url": "https://reportalab-demo.onrender.com/panel",
+      "repository": "https://github.com/xXRenzoElProXx/reportalab",
+      "profile": "https://github.com/xXRenzoElProXx",
+      "details": [
+        "Reportes públicos asociados a equipos y ubicaciones.",
+        "Seguimiento privado y público de incidencias por código.",
+        "Autenticación por cookies y roles para técnicos y administradores.",
+        "API REST con validación, SQL parametrizado y PostgreSQL."
+      ]
+    }
+  ]
+}
