@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portafolio-personal-renzoc26s-projects.vercel.app/sitemap.xml
